@@ -81,3 +81,16 @@ site:
           draft: true
           content:
             directory: ./pueba-dunha-landing-page/landing-page
+    - type: section
+      key: section-7
+      title: Proba do Help Center
+      path: proba-do-help-center
+      children:
+        - type: space
+          key: space-7
+          title: Help Center
+          path: help-center
+          default: true
+          draft: true
+          content:
+            directory: ./proba-do-help-center/help-center
