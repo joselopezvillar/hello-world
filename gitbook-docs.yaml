@@ -70,12 +70,13 @@ site:
             directory: ./help-center
     - type: section
       key: section-6
-      title: Pueba dunha Landing Page
-      path: pueba-dunha-landing-page
+      title: Proba dunha Landing Page
+      path: proba-dunha-landing-page
+      description: ""
       children:
         - type: space
           key: space-6
-          title: Landing Page
+          title: Proba dunha Landing Page
           path: landing-page
           default: true
           draft: true
