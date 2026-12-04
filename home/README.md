@@ -1,5 +1,5 @@
 ---
-description: Welcome to your team’s developer platform
+description: Benvido a plataforma de desenvolvemento do teu equipo!
 icon: house
 layout:
   width: wide
@@ -23,11 +23,11 @@ layout:
     visible: false
 ---
 
-# Developer Platform
+# Plataforma para os programadores
 
-<button type="button" class="button primary" data-action="ask" data-icon="gitbook-assistant">Ask a question...</button>
+<button type="button" class="button primary" data-action="ask" data-icon="gitbook-assistant">Fai unha pregunta...</button>
 
-<button type="button" class="button secondary" data-action="ask" data-query="How do I get started?" data-icon="rocket-launch">Get started</button><button type="button" class="button secondary" data-action="ask" data-query="How do I authenticate with the developer platform?" data-icon="key">Authenticate</button><button type="button" class="button secondary" data-action="ask" data-query="How do I integrate with my stack?" data-icon="code">Integrate</button><button type="button" class="button secondary" data-action="ask" data-query="How do I contribute?" data-icon="code-pull-request">Contribute</button>
+<button type="button" class="button secondary" data-action="ask" data-query="How do I get started?" data-icon="rocket-launch">Comezamos!</button><button type="button" class="button secondary" data-action="ask" data-query="How do I authenticate with the developer platform?" data-icon="key">Autentica</button><button type="button" class="button secondary" data-action="ask" data-query="How do I integrate with my stack?" data-icon="code">Integra</button><button type="button" class="button secondary" data-action="ask" data-query="How do I contribute?" data-icon="code-pull-request">Contribúe</button>
 
 &#x20;
 
