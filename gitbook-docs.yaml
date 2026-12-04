@@ -108,3 +108,16 @@ site:
           draft: true
           content:
             directory: ./proba-de-product-docs/product-docs
+    - type: section
+      key: section-9
+      title: UD5. Aplicacións web de escritorio
+      path: ud5.-aplicacions-web-de-escritorio
+      children:
+        - type: space
+          key: space-9
+          title: UD5. Aplicacións web de escritorio
+          path: ud5.-aplicacions-web-de-escritorio
+          default: true
+          draft: true
+          content:
+            directory: ./ud5.-aplicacions-web-de-escritorio
